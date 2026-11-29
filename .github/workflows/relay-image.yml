@@ -20,4 +20,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/${{ github.repository_owner }}/dabanks-relay:latest
+          tags: ghcr.io/cent343/dabanks-relay:latest
