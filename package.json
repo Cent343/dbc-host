@@ -1,0 +1,1 @@
+{ "name": "dabanks-relay", "version": "1.0.0", "private": true, "main": "relay.js", "scripts": { "start": "node relay.js" }, "engines": { "node": ">=18" } }

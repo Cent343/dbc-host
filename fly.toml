@@ -1,0 +1,16 @@
+# Change "dabanks-relay-yourname" to a unique name (or let `fly launch` choose one)
+app = "dabanks-relay-yourname"
+primary_region = "jnb"
+
+[build]
+
+[http_service]
+  internal_port = 8787
+  force_https = true
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"

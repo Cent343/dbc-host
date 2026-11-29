@@ -1,0 +1,17 @@
+# Render blueprint for the Dabanks relay (free plan: sleeps after ~15 min without traffic).
+# Put the CONTENTS of the relay folder at the top of a GitHub repo, then Render > New > Blueprint.
+services:
+  - type: web
+    name: dabanks-relay-render
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8787"
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_KEY
+        sync: false
