@@ -1,5 +1,5 @@
 # Change "dabanks-relay-yourname" to a unique name (or let `fly launch` choose one)
-app = "dabanks-relay-yourname"
+app = "dbcappx"
 primary_region = "jnb"
 
 [build]
